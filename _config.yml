@@ -1,0 +1,54 @@
+# Jekyll config for HAP Blog — GitHub Pages
+title: 해오름드론항공 블로그
+description: >-
+  전남 고흥 농업·산업·교육용 드론 전문기업. ISO 9001/14001/45001 인증,
+  KIAST 정비능력 인증, 산업용드론정비사 1급 보유. HV20·HG-240·E616P
+  활용 실전 가이드와 정부지원사업·교육 정보 제공.
+author: 해오름드론항공
+email: cs@eftdrone.com
+
+# URL config — GitHub Pages가 자동으로 셋업
+url: "https://bingo120212-cloud.github.io"
+baseurl: "/hap-blog"
+
+# 빌트인 GH Pages 테마 (jekyll-theme-cayman·minimal·primer 등 선택)
+theme: jekyll-theme-cayman
+
+# Plugins (GitHub Pages 화이트리스트)
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Permalink: SEO 친화
+permalink: /:year/:month/:day/:title/
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+timezone: Asia/Seoul
+encoding: utf-8
+
+# Exclude (배포 제외)
+exclude:
+  - vendor/
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+
+# SEO defaults
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      author: 해오름드론항공
+      comments: false
+
+# Social
+social:
+  name: 해오름드론항공
+  links:
+    - https://eftdrone.com
+    - https://github.com/bingo120212-cloud
